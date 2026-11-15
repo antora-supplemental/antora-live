@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 endif::[]
@@ -43,6 +44,15 @@ https://docs.antora-supplemental.org/antora-live/[*Explore the docs »*] ·
 link:https://github.com/antora-supplemental/antora-live/issues[Report Bug] ·
 link:https://github.com/antora-supplemental/antora-live/issues[Request Feature]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 

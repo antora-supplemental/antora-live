@@ -1,6 +1,10 @@
 = Changelog
 :toc:
 
+== 2026-11-15
+
+* The README contents list now sits under the header inside the expander.
+
 == 2026-10-21 — Hub home URL
 
 * Links to the org hub use `/home/live-docs/` (hub component renamed from `docs` to `home`; old `/docs/` URLs redirect).
