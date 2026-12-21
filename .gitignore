@@ -16,3 +16,6 @@ docs/**/.cache/
 !/.github/workflows/notify-docs-hub-extension.yml
 !/.editorconfig
 !/.gitattributes
+!.github/
+!.github/workflows/
+!.github/workflows/notify-docs-hub.yml
